@@ -186,19 +186,6 @@
         },
 
         {
-            "name": "Final Project (Open ended)",
-            "type": "coreclr",
-            "request": "launch",
-            "preLaunchTask": "build-final-FinalProject",
-            "program": "${workspaceFolder}/final/FinalProject/bin/Debug/net10.0/FinalProject.dll",
-            "args": [],
-            "cwd": "${workspaceFolder}/final/FinalProject",
-            "console": "integratedTerminal",
-            "internalConsoleOptions": "neverOpen",
-            "stopAtEntry": false
-        },
-
-        {
             "name": "Foundation 1 (YouTube)",
             "type": "coreclr",
             "request": "launch",

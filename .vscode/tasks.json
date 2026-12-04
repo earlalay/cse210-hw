@@ -186,19 +186,6 @@
         },
 
         {
-            "label": "build-final-FinalProject",
-            "command": "dotnet",
-            "type": "process",
-            "args": [
-                "build",
-                "${workspaceFolder}/final/FinalProject/FinalProject.csproj",
-                "/property:GenerateFullPaths=true",
-                "/consoleloggerparameters:NoSummary"
-            ],
-            "problemMatcher": "$msCompile"
-        },
-
-        {
             "label": "build-final-Foundation1",
             "command": "dotnet",
             "type": "process",
