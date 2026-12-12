@@ -7,7 +7,7 @@ class Address
     private string _country;
 
     // constructors
-    public Address (string streetAddress, string city, string stateOrProvince, string country)
+    public Address(string streetAddress, string city, string stateOrProvince, string country)
     {
         _streetAddress = streetAddress;
         _city = city;

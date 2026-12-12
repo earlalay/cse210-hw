@@ -24,6 +24,7 @@ class Program
         Order order3 = new Order(new List<Product>{product5, product6}, customer3);
 
         List<Order> orders = new List<Order>{order1, order2, order3};
+        
         foreach (Order order in orders)
         {
             Console.WriteLine(order.ShippingLabel());

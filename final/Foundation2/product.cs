@@ -7,7 +7,7 @@ class Product
     private int _quantity;
 
     // constructors
-    public Product (string name, int productId, double price, int quantity)
+    public Product(string name, int productId, double price, int quantity)
     {
         _name = name;
         _productId = productId;
