@@ -10,28 +10,19 @@ class Program
 
         Outdoor outdoor = new Outdoor("Kindergarden End-of-Year Party", "Come participate in many outdoor activities with your kindergardener to celebrate a great year!", "6/13/28", "11 am","213 Learning Avenue, Mountains, Montana", "Slightly Cloudy");
 
-        Console.WriteLine(lecture.StandardMessage());
-        Console.WriteLine();
-        Console.WriteLine(lecture.FullMessage());
-        Console.WriteLine();
-        Console.WriteLine(lecture.ShortMessage());
+        List<Event> events = new List<Event>{lecture, reception, outdoor};
 
-        Console.WriteLine();
-        Console.WriteLine();
-
-        Console.WriteLine(reception.StandardMessage());
-        Console.WriteLine();
-        Console.WriteLine(reception.FullMessage());
-        Console.WriteLine();
-        Console.WriteLine(reception.ShortMessage());
-
-        Console.WriteLine();
-        Console.WriteLine();
-
-        Console.WriteLine(outdoor.StandardMessage());
-        Console.WriteLine();
-        Console.WriteLine(outdoor.FullMessage());
-        Console.WriteLine();
-        Console.WriteLine(outdoor.ShortMessage());
+        // I think event is a keyword. It was getting mad at me for using
+        // 'event' in the foreach loop. So I went with singleEvent.
+        foreach (Event singleEvent in events)
+        {
+            Console.WriteLine();
+            Console.WriteLine(singleEvent.StandardMessage());
+            Console.WriteLine();
+            Console.WriteLine(singleEvent.FullMessage());
+            Console.WriteLine();
+            Console.WriteLine(singleEvent.ShortMessage());
+            Console.WriteLine();
+        }
     }
 }
